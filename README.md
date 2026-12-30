@@ -3,7 +3,7 @@
 This is where [Kited](https://github.com/fil-technology/Kited-releases) for Mac is downloaded from. The source code is not here.
 Installed copies look for updates at <https://updates.fil.technology/kited/appcast.xml>.
 
-Kited needs macOS 27.0 or later, a Mac with Apple silicon, and Apple Intelligence turned on.
+Kited needs macOS 26.0 or later, a Mac with Apple silicon, and Apple Intelligence turned on.
 
 ## Install
 
